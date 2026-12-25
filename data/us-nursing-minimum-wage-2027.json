@@ -1,0 +1,2994 @@
+{
+  "title": "2027 US Nursing, CNA & Healthcare Minimum Wage Dataset (All 50 States + DC)",
+  "publisher": "NursingJobs.Now",
+  "publisher_url": "https://nursingjobs.now/nursing-minimum-wage-2027?utm_source=github&utm_medium=open-dataset&utm_campaign=minimum-wage-2027",
+  "license": "CC-BY-4.0",
+  "verified_date": "2026-12-25",
+  "bls_oews_period": "May 2025",
+  "federal_minimum_wage_usd": 7.25,
+  "jan_1_2027_raiser_count": 17,
+  "mcp_endpoint": "https://nursingjobs.now/api/mcp",
+  "mcp_tool": "check_2027_nursing_pay_floor",
+  "states": [
+    {
+      "code": "AL",
+      "name": "Alabama",
+      "slug": "alabama",
+      "rate_2026_usd": 7.25,
+      "rate_jan_2027_usd": 7.25,
+      "change_jan_1_usd": 0,
+      "rises_jan_1": false,
+      "effective_date": "2009-07-24",
+      "driver": "federal",
+      "healthcare_top_floor_usd": 7.25,
+      "healthcare_law": null,
+      "healthcare_tiers": [],
+      "mid_2027_note": null,
+      "local_higher_note": null,
+      "agency": "U.S. Department of Labor (FLSA)",
+      "source_url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+      "wages": {
+        "cna": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "hha": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "lpn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "rn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        }
+      },
+      "interactive_checker_url": "https://nursingjobs.now/nursing-minimum-wage-2027/alabama?utm_source=github&utm_medium=open-dataset&utm_campaign=minimum-wage-2027"
+    },
+    {
+      "code": "AK",
+      "name": "Alaska",
+      "slug": "alaska",
+      "rate_2026_usd": 14,
+      "rate_jan_2027_usd": 14,
+      "change_jan_1_usd": 0,
+      "rises_jan_1": false,
+      "effective_date": "2026-07-01",
+      "driver": "mid-2027",
+      "healthcare_top_floor_usd": 14,
+      "healthcare_law": null,
+      "healthcare_tiers": [],
+      "mid_2027_note": "Scheduled to rise from $14.00 to $15.00/hr on July 1, 2027 under Ballot Measure 1.",
+      "local_higher_note": null,
+      "agency": "Alaska Department of Labor and Workforce Development",
+      "source_url": "https://labor.alaska.gov/lss/whhome.htm",
+      "wages": {
+        "cna": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "hha": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "lpn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "rn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        }
+      },
+      "interactive_checker_url": "https://nursingjobs.now/nursing-minimum-wage-2027/alaska?utm_source=github&utm_medium=open-dataset&utm_campaign=minimum-wage-2027"
+    },
+    {
+      "code": "AZ",
+      "name": "Arizona",
+      "slug": "arizona",
+      "rate_2026_usd": 15.15,
+      "rate_jan_2027_usd": 15.65,
+      "change_jan_1_usd": 0.5,
+      "rises_jan_1": true,
+      "effective_date": "2027-01-01",
+      "driver": "jan-1-cpi",
+      "healthcare_top_floor_usd": 15.65,
+      "healthcare_law": null,
+      "healthcare_tiers": [],
+      "mid_2027_note": null,
+      "local_higher_note": "Flagstaff and Tucson enforce higher local municipal minimum wages.",
+      "agency": "Industrial Commission of Arizona",
+      "source_url": "https://www.azica.gov/labor-minimum-wage-main-page",
+      "wages": {
+        "cna": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "hha": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "lpn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "rn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        }
+      },
+      "interactive_checker_url": "https://nursingjobs.now/nursing-minimum-wage-2027/arizona?utm_source=github&utm_medium=open-dataset&utm_campaign=minimum-wage-2027"
+    },
+    {
+      "code": "AR",
+      "name": "Arkansas",
+      "slug": "arkansas",
+      "rate_2026_usd": 11,
+      "rate_jan_2027_usd": 11,
+      "change_jan_1_usd": 0,
+      "rises_jan_1": false,
+      "effective_date": "2021-01-01",
+      "driver": "state-flat",
+      "healthcare_top_floor_usd": 11,
+      "healthcare_law": null,
+      "healthcare_tiers": [],
+      "mid_2027_note": null,
+      "local_higher_note": null,
+      "agency": "Arkansas Division of Labor",
+      "source_url": "https://www.labor.arkansas.gov/labor/labor-standards/minimum-wage-and-overtime/",
+      "wages": {
+        "cna": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "hha": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "lpn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "rn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        }
+      },
+      "interactive_checker_url": "https://nursingjobs.now/nursing-minimum-wage-2027/arkansas?utm_source=github&utm_medium=open-dataset&utm_campaign=minimum-wage-2027"
+    },
+    {
+      "code": "CA",
+      "name": "California",
+      "slug": "california",
+      "rate_2026_usd": 16.9,
+      "rate_jan_2027_usd": 17.4,
+      "change_jan_1_usd": 0.5,
+      "rises_jan_1": true,
+      "effective_date": "2027-01-01",
+      "driver": "jan-1-cpi",
+      "healthcare_top_floor_usd": 25,
+      "healthcare_law": "California SB 525 (Labor Code Section 1182.14) sets dedicated healthcare worker minimum wages from $19.28 to $25.00/hr covering CNAs, nurses, aides, technicians, clerical, and hospital support staff.",
+      "healthcare_tiers": [
+        {
+          "id": "ca-tier-1",
+          "label": "Large health systems (10,000+ FTE), dialysis clinics & counties >5M pop.",
+          "hourlyUsd": 25,
+          "effective": "2026-07-01",
+          "nextMilestone": "Annual CPI indexing begins January 1, 2028"
+        },
+        {
+          "id": "ca-tier-2",
+          "label": "Other covered private hospitals, acute/psych facilities & large medical groups",
+          "hourlyUsd": 23,
+          "effective": "2026-07-01",
+          "nextMilestone": "Rises to $25.00/hr on July 1, 2028"
+        },
+        {
+          "id": "ca-tier-3",
+          "label": "Community health clinics, rural health clinics & intermittent clinics",
+          "hourlyUsd": 22,
+          "effective": "2026-07-01",
+          "nextMilestone": "Rises to $25.00/hr on July 1, 2027"
+        },
+        {
+          "id": "ca-tier-4",
+          "label": "Qualifying safety-net hospitals & small-county facilities",
+          "hourlyUsd": 19.28,
+          "effective": "2026-07-01",
+          "nextMilestone": "Annual 3.5% step-ups toward $25.00/hr by 2033"
+        }
+      ],
+      "mid_2027_note": "SB 525 Tier 3 community and rural clinics rise from $22.00 to $25.00/hr on July 1, 2027.",
+      "local_higher_note": "Cities including San Francisco, West Hollywood, Los Angeles, and San Jose enforce higher local floors.",
+      "agency": "California Department of Industrial Relations (DIR)",
+      "source_url": "https://www.dir.ca.gov/dlse/Health-Care-Worker-Minimum-Wage-FAQ.htm",
+      "wages": {
+        "cna": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "hha": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "lpn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "rn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        }
+      },
+      "interactive_checker_url": "https://nursingjobs.now/nursing-minimum-wage-2027/california?utm_source=github&utm_medium=open-dataset&utm_campaign=minimum-wage-2027"
+    },
+    {
+      "code": "CO",
+      "name": "Colorado",
+      "slug": "colorado",
+      "rate_2026_usd": 15.16,
+      "rate_jan_2027_usd": 15.71,
+      "change_jan_1_usd": 0.55,
+      "rises_jan_1": true,
+      "effective_date": "2027-01-01",
+      "driver": "jan-1-cpi",
+      "healthcare_top_floor_usd": 15.71,
+      "healthcare_law": null,
+      "healthcare_tiers": [],
+      "mid_2027_note": null,
+      "local_higher_note": "Denver, Boulder, Boulder County, and Edgewater enforce higher local minimum wages.",
+      "agency": "Colorado Department of Labor and Employment (CDLE)",
+      "source_url": "https://cdle.colorado.gov/wage-and-hour-law/minimum-wage",
+      "wages": {
+        "cna": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "hha": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "lpn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "rn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        }
+      },
+      "interactive_checker_url": "https://nursingjobs.now/nursing-minimum-wage-2027/colorado?utm_source=github&utm_medium=open-dataset&utm_campaign=minimum-wage-2027"
+    },
+    {
+      "code": "CT",
+      "name": "Connecticut",
+      "slug": "connecticut",
+      "rate_2026_usd": 16.94,
+      "rate_jan_2027_usd": 17.48,
+      "change_jan_1_usd": 0.54,
+      "rises_jan_1": true,
+      "effective_date": "2027-01-01",
+      "driver": "jan-1-cpi",
+      "healthcare_top_floor_usd": 17.48,
+      "healthcare_law": null,
+      "healthcare_tiers": [],
+      "mid_2027_note": null,
+      "local_higher_note": null,
+      "agency": "Connecticut Department of Labor",
+      "source_url": "https://portal.ct.gov/dol/divisions/wage-and-workplace-standards",
+      "wages": {
+        "cna": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "hha": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "lpn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "rn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        }
+      },
+      "interactive_checker_url": "https://nursingjobs.now/nursing-minimum-wage-2027/connecticut?utm_source=github&utm_medium=open-dataset&utm_campaign=minimum-wage-2027"
+    },
+    {
+      "code": "DE",
+      "name": "Delaware",
+      "slug": "delaware",
+      "rate_2026_usd": 15,
+      "rate_jan_2027_usd": 15,
+      "change_jan_1_usd": 0,
+      "rises_jan_1": false,
+      "effective_date": "2025-01-01",
+      "driver": "state-flat",
+      "healthcare_top_floor_usd": 15,
+      "healthcare_law": null,
+      "healthcare_tiers": [],
+      "mid_2027_note": null,
+      "local_higher_note": null,
+      "agency": "Delaware Department of Labor",
+      "source_url": "https://labor.delaware.gov/divisions/industrial-affairs/wage-hour/minimum-wage/",
+      "wages": {
+        "cna": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "hha": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "lpn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "rn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        }
+      },
+      "interactive_checker_url": "https://nursingjobs.now/nursing-minimum-wage-2027/delaware?utm_source=github&utm_medium=open-dataset&utm_campaign=minimum-wage-2027"
+    },
+    {
+      "code": "DC",
+      "name": "District of Columbia",
+      "slug": "district-of-columbia",
+      "rate_2026_usd": 18.4,
+      "rate_jan_2027_usd": 18.4,
+      "change_jan_1_usd": 0,
+      "rises_jan_1": false,
+      "effective_date": "2026-07-01",
+      "driver": "mid-2027",
+      "healthcare_top_floor_usd": 18.4,
+      "healthcare_law": null,
+      "healthcare_tiers": [],
+      "mid_2027_note": "Scheduled CPI adjustment takes effect July 1, 2027 (above the $18.40/hr baseline).",
+      "local_higher_note": null,
+      "agency": "DC Department of Employment Services (DOES)",
+      "source_url": "https://does.dc.gov/service/office-wage-hour-compliance-0",
+      "wages": {
+        "cna": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "hha": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "lpn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "rn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        }
+      },
+      "interactive_checker_url": "https://nursingjobs.now/nursing-minimum-wage-2027/district-of-columbia?utm_source=github&utm_medium=open-dataset&utm_campaign=minimum-wage-2027"
+    },
+    {
+      "code": "FL",
+      "name": "Florida",
+      "slug": "florida",
+      "rate_2026_usd": 15,
+      "rate_jan_2027_usd": 15,
+      "change_jan_1_usd": 0,
+      "rises_jan_1": false,
+      "effective_date": "2026-09-30",
+      "driver": "mid-2027",
+      "healthcare_top_floor_usd": 15,
+      "healthcare_law": null,
+      "healthcare_tiers": [],
+      "mid_2027_note": "Annual CPI indexing begins September 30, 2027 after reaching $15.00/hr in September 2026.",
+      "local_higher_note": null,
+      "agency": "FloridaCommerce",
+      "source_url": "https://www.floridajobs.org/business-growth-and-partnerships/for-employers/display-posters-and-required-notices",
+      "wages": {
+        "cna": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "hha": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "lpn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "rn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        }
+      },
+      "interactive_checker_url": "https://nursingjobs.now/nursing-minimum-wage-2027/florida?utm_source=github&utm_medium=open-dataset&utm_campaign=minimum-wage-2027"
+    },
+    {
+      "code": "GA",
+      "name": "Georgia",
+      "slug": "georgia",
+      "rate_2026_usd": 7.25,
+      "rate_jan_2027_usd": 7.25,
+      "change_jan_1_usd": 0,
+      "rises_jan_1": false,
+      "effective_date": "2009-07-24",
+      "driver": "federal",
+      "healthcare_top_floor_usd": 7.25,
+      "healthcare_law": null,
+      "healthcare_tiers": [],
+      "mid_2027_note": null,
+      "local_higher_note": null,
+      "agency": "U.S. Department of Labor (FLSA; GA statutory rate $5.15 superseded by federal $7.25)",
+      "source_url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+      "wages": {
+        "cna": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "hha": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "lpn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "rn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        }
+      },
+      "interactive_checker_url": "https://nursingjobs.now/nursing-minimum-wage-2027/georgia?utm_source=github&utm_medium=open-dataset&utm_campaign=minimum-wage-2027"
+    },
+    {
+      "code": "HI",
+      "name": "Hawaii",
+      "slug": "hawaii",
+      "rate_2026_usd": 16,
+      "rate_jan_2027_usd": 16,
+      "change_jan_1_usd": 0,
+      "rises_jan_1": false,
+      "effective_date": "2026-01-01",
+      "driver": "state-flat",
+      "healthcare_top_floor_usd": 16,
+      "healthcare_law": null,
+      "healthcare_tiers": [],
+      "mid_2027_note": "Remains $16.00/hr through 2027; scheduled to reach $18.00/hr on January 1, 2028.",
+      "local_higher_note": null,
+      "agency": "Hawaii Department of Labor and Industrial Relations",
+      "source_url": "https://labor.hawaii.gov/wsd/minimum-wage/",
+      "wages": {
+        "cna": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "hha": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "lpn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "rn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        }
+      },
+      "interactive_checker_url": "https://nursingjobs.now/nursing-minimum-wage-2027/hawaii?utm_source=github&utm_medium=open-dataset&utm_campaign=minimum-wage-2027"
+    },
+    {
+      "code": "ID",
+      "name": "Idaho",
+      "slug": "idaho",
+      "rate_2026_usd": 7.25,
+      "rate_jan_2027_usd": 7.25,
+      "change_jan_1_usd": 0,
+      "rises_jan_1": false,
+      "effective_date": "2009-07-24",
+      "driver": "federal",
+      "healthcare_top_floor_usd": 7.25,
+      "healthcare_law": null,
+      "healthcare_tiers": [],
+      "mid_2027_note": null,
+      "local_higher_note": null,
+      "agency": "Idaho Department of Labor",
+      "source_url": "https://www.labor.idaho.gov/businesses/labor-laws/",
+      "wages": {
+        "cna": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "hha": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "lpn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "rn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        }
+      },
+      "interactive_checker_url": "https://nursingjobs.now/nursing-minimum-wage-2027/idaho?utm_source=github&utm_medium=open-dataset&utm_campaign=minimum-wage-2027"
+    },
+    {
+      "code": "IL",
+      "name": "Illinois",
+      "slug": "illinois",
+      "rate_2026_usd": 15,
+      "rate_jan_2027_usd": 15,
+      "change_jan_1_usd": 0,
+      "rises_jan_1": false,
+      "effective_date": "2025-01-01",
+      "driver": "state-flat",
+      "healthcare_top_floor_usd": 15,
+      "healthcare_law": null,
+      "healthcare_tiers": [],
+      "mid_2027_note": null,
+      "local_higher_note": "Chicago and Cook County enforce higher local minimum wages (updated July 1).",
+      "agency": "Illinois Department of Labor",
+      "source_url": "https://labor.illinois.gov/laws-rules/fls/minimum-wage-law.html",
+      "wages": {
+        "cna": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "hha": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "lpn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "rn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        }
+      },
+      "interactive_checker_url": "https://nursingjobs.now/nursing-minimum-wage-2027/illinois?utm_source=github&utm_medium=open-dataset&utm_campaign=minimum-wage-2027"
+    },
+    {
+      "code": "IN",
+      "name": "Indiana",
+      "slug": "indiana",
+      "rate_2026_usd": 7.25,
+      "rate_jan_2027_usd": 7.25,
+      "change_jan_1_usd": 0,
+      "rises_jan_1": false,
+      "effective_date": "2009-07-24",
+      "driver": "federal",
+      "healthcare_top_floor_usd": 7.25,
+      "healthcare_law": null,
+      "healthcare_tiers": [],
+      "mid_2027_note": null,
+      "local_higher_note": null,
+      "agency": "Indiana Department of Labor",
+      "source_url": "https://www.in.gov/dol/wage-and-hour/",
+      "wages": {
+        "cna": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "hha": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "lpn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "rn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        }
+      },
+      "interactive_checker_url": "https://nursingjobs.now/nursing-minimum-wage-2027/indiana?utm_source=github&utm_medium=open-dataset&utm_campaign=minimum-wage-2027"
+    },
+    {
+      "code": "IA",
+      "name": "Iowa",
+      "slug": "iowa",
+      "rate_2026_usd": 7.25,
+      "rate_jan_2027_usd": 7.25,
+      "change_jan_1_usd": 0,
+      "rises_jan_1": false,
+      "effective_date": "2009-07-24",
+      "driver": "federal",
+      "healthcare_top_floor_usd": 7.25,
+      "healthcare_law": null,
+      "healthcare_tiers": [],
+      "mid_2027_note": null,
+      "local_higher_note": null,
+      "agency": "Iowa Division of Labor",
+      "source_url": "https://dial.iowa.gov/about/divisions/labor-services",
+      "wages": {
+        "cna": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "hha": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "lpn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "rn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        }
+      },
+      "interactive_checker_url": "https://nursingjobs.now/nursing-minimum-wage-2027/iowa?utm_source=github&utm_medium=open-dataset&utm_campaign=minimum-wage-2027"
+    },
+    {
+      "code": "KS",
+      "name": "Kansas",
+      "slug": "kansas",
+      "rate_2026_usd": 7.25,
+      "rate_jan_2027_usd": 7.25,
+      "change_jan_1_usd": 0,
+      "rises_jan_1": false,
+      "effective_date": "2010-01-01",
+      "driver": "federal",
+      "healthcare_top_floor_usd": 7.25,
+      "healthcare_law": null,
+      "healthcare_tiers": [],
+      "mid_2027_note": null,
+      "local_higher_note": null,
+      "agency": "Kansas Department of Labor",
+      "source_url": "https://www.dol.ks.gov/employers/workplace-laws",
+      "wages": {
+        "cna": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "hha": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "lpn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "rn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        }
+      },
+      "interactive_checker_url": "https://nursingjobs.now/nursing-minimum-wage-2027/kansas?utm_source=github&utm_medium=open-dataset&utm_campaign=minimum-wage-2027"
+    },
+    {
+      "code": "KY",
+      "name": "Kentucky",
+      "slug": "kentucky",
+      "rate_2026_usd": 7.25,
+      "rate_jan_2027_usd": 7.25,
+      "change_jan_1_usd": 0,
+      "rises_jan_1": false,
+      "effective_date": "2009-07-24",
+      "driver": "federal",
+      "healthcare_top_floor_usd": 7.25,
+      "healthcare_law": null,
+      "healthcare_tiers": [],
+      "mid_2027_note": null,
+      "local_higher_note": null,
+      "agency": "Kentucky Education and Labor Cabinet",
+      "source_url": "https://elc.ky.gov/workplace-standards/Pages/Wages-and-Hours.aspx",
+      "wages": {
+        "cna": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "hha": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "lpn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "rn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        }
+      },
+      "interactive_checker_url": "https://nursingjobs.now/nursing-minimum-wage-2027/kentucky?utm_source=github&utm_medium=open-dataset&utm_campaign=minimum-wage-2027"
+    },
+    {
+      "code": "LA",
+      "name": "Louisiana",
+      "slug": "louisiana",
+      "rate_2026_usd": 7.25,
+      "rate_jan_2027_usd": 7.25,
+      "change_jan_1_usd": 0,
+      "rises_jan_1": false,
+      "effective_date": "2009-07-24",
+      "driver": "federal",
+      "healthcare_top_floor_usd": 7.25,
+      "healthcare_law": null,
+      "healthcare_tiers": [],
+      "mid_2027_note": null,
+      "local_higher_note": null,
+      "agency": "U.S. Department of Labor (FLSA)",
+      "source_url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+      "wages": {
+        "cna": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "hha": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "lpn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "rn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        }
+      },
+      "interactive_checker_url": "https://nursingjobs.now/nursing-minimum-wage-2027/louisiana?utm_source=github&utm_medium=open-dataset&utm_campaign=minimum-wage-2027"
+    },
+    {
+      "code": "ME",
+      "name": "Maine",
+      "slug": "maine",
+      "rate_2026_usd": 15.1,
+      "rate_jan_2027_usd": 15.7,
+      "change_jan_1_usd": 0.6,
+      "rises_jan_1": true,
+      "effective_date": "2027-01-01",
+      "driver": "jan-1-cpi",
+      "healthcare_top_floor_usd": 15.7,
+      "healthcare_law": null,
+      "healthcare_tiers": [],
+      "mid_2027_note": null,
+      "local_higher_note": "Portland and Rockland enforce higher local municipal minimum wages.",
+      "agency": "Maine Department of Labor",
+      "source_url": "https://www.maine.gov/labor/labor_laws/minimum_wage_faq.html",
+      "wages": {
+        "cna": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "hha": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "lpn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "rn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        }
+      },
+      "interactive_checker_url": "https://nursingjobs.now/nursing-minimum-wage-2027/maine?utm_source=github&utm_medium=open-dataset&utm_campaign=minimum-wage-2027"
+    },
+    {
+      "code": "MD",
+      "name": "Maryland",
+      "slug": "maryland",
+      "rate_2026_usd": 15,
+      "rate_jan_2027_usd": 15,
+      "change_jan_1_usd": 0,
+      "rises_jan_1": false,
+      "effective_date": "2024-01-01",
+      "driver": "state-flat",
+      "healthcare_top_floor_usd": 15,
+      "healthcare_law": null,
+      "healthcare_tiers": [],
+      "mid_2027_note": null,
+      "local_higher_note": "Montgomery County and Howard County enforce higher county minimum wages.",
+      "agency": "Maryland Department of Labor",
+      "source_url": "https://www.labor.maryland.gov/labor/wages/wagehrfacts.shtml",
+      "wages": {
+        "cna": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "hha": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "lpn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "rn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        }
+      },
+      "interactive_checker_url": "https://nursingjobs.now/nursing-minimum-wage-2027/maryland?utm_source=github&utm_medium=open-dataset&utm_campaign=minimum-wage-2027"
+    },
+    {
+      "code": "MA",
+      "name": "Massachusetts",
+      "slug": "massachusetts",
+      "rate_2026_usd": 15,
+      "rate_jan_2027_usd": 15,
+      "change_jan_1_usd": 0,
+      "rises_jan_1": false,
+      "effective_date": "2023-01-01",
+      "driver": "state-flat",
+      "healthcare_top_floor_usd": 15,
+      "healthcare_law": null,
+      "healthcare_tiers": [],
+      "mid_2027_note": null,
+      "local_higher_note": null,
+      "agency": "Massachusetts Executive Office of Labor and Workforce Development",
+      "source_url": "https://www.mass.gov/info-details/massachusetts-law-about-minimum-wage",
+      "wages": {
+        "cna": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "hha": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "lpn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "rn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        }
+      },
+      "interactive_checker_url": "https://nursingjobs.now/nursing-minimum-wage-2027/massachusetts?utm_source=github&utm_medium=open-dataset&utm_campaign=minimum-wage-2027"
+    },
+    {
+      "code": "MI",
+      "name": "Michigan",
+      "slug": "michigan",
+      "rate_2026_usd": 13.73,
+      "rate_jan_2027_usd": 15,
+      "change_jan_1_usd": 1.27,
+      "rises_jan_1": true,
+      "effective_date": "2027-01-01",
+      "driver": "jan-1-statute",
+      "healthcare_top_floor_usd": 15,
+      "healthcare_law": null,
+      "healthcare_tiers": [],
+      "mid_2027_note": "Largest January 1, 2027 state increase (+$1.27/hr), lifting Michigan to $15.00/hr.",
+      "local_higher_note": null,
+      "agency": "Michigan Department of Labor and Economic Opportunity (LEO)",
+      "source_url": "https://www.michigan.gov/leo/bureaus-agencies/ber/wage-and-hour",
+      "wages": {
+        "cna": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "hha": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "lpn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "rn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        }
+      },
+      "interactive_checker_url": "https://nursingjobs.now/nursing-minimum-wage-2027/michigan?utm_source=github&utm_medium=open-dataset&utm_campaign=minimum-wage-2027"
+    },
+    {
+      "code": "MN",
+      "name": "Minnesota",
+      "slug": "minnesota",
+      "rate_2026_usd": 11.41,
+      "rate_jan_2027_usd": 11.87,
+      "change_jan_1_usd": 0.46,
+      "rises_jan_1": true,
+      "effective_date": "2027-01-01",
+      "driver": "jan-1-cpi",
+      "healthcare_top_floor_usd": 11.87,
+      "healthcare_law": null,
+      "healthcare_tiers": [],
+      "mid_2027_note": null,
+      "local_higher_note": "Minneapolis and St. Paul enforce higher city minimum wages.",
+      "agency": "Minnesota Department of Labor and Industry",
+      "source_url": "https://www.dli.mn.gov/minwage",
+      "wages": {
+        "cna": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "hha": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "lpn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "rn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        }
+      },
+      "interactive_checker_url": "https://nursingjobs.now/nursing-minimum-wage-2027/minnesota?utm_source=github&utm_medium=open-dataset&utm_campaign=minimum-wage-2027"
+    },
+    {
+      "code": "MS",
+      "name": "Mississippi",
+      "slug": "mississippi",
+      "rate_2026_usd": 7.25,
+      "rate_jan_2027_usd": 7.25,
+      "change_jan_1_usd": 0,
+      "rises_jan_1": false,
+      "effective_date": "2009-07-24",
+      "driver": "federal",
+      "healthcare_top_floor_usd": 7.25,
+      "healthcare_law": null,
+      "healthcare_tiers": [],
+      "mid_2027_note": null,
+      "local_higher_note": null,
+      "agency": "U.S. Department of Labor (FLSA)",
+      "source_url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+      "wages": {
+        "cna": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "hha": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "lpn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "rn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        }
+      },
+      "interactive_checker_url": "https://nursingjobs.now/nursing-minimum-wage-2027/mississippi?utm_source=github&utm_medium=open-dataset&utm_campaign=minimum-wage-2027"
+    },
+    {
+      "code": "MO",
+      "name": "Missouri",
+      "slug": "missouri",
+      "rate_2026_usd": 15,
+      "rate_jan_2027_usd": 15,
+      "change_jan_1_usd": 0,
+      "rises_jan_1": false,
+      "effective_date": "2026-01-01",
+      "driver": "state-flat",
+      "healthcare_top_floor_usd": 15,
+      "healthcare_law": null,
+      "healthcare_tiers": [],
+      "mid_2027_note": null,
+      "local_higher_note": null,
+      "agency": "Missouri Department of Labor and Industrial Relations",
+      "source_url": "https://labor.mo.gov/dls/minimum-wage",
+      "wages": {
+        "cna": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "hha": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "lpn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "rn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        }
+      },
+      "interactive_checker_url": "https://nursingjobs.now/nursing-minimum-wage-2027/missouri?utm_source=github&utm_medium=open-dataset&utm_campaign=minimum-wage-2027"
+    },
+    {
+      "code": "MT",
+      "name": "Montana",
+      "slug": "montana",
+      "rate_2026_usd": 10.85,
+      "rate_jan_2027_usd": 11.2,
+      "change_jan_1_usd": 0.35,
+      "rises_jan_1": true,
+      "effective_date": "2027-01-01",
+      "driver": "jan-1-cpi",
+      "healthcare_top_floor_usd": 11.2,
+      "healthcare_law": null,
+      "healthcare_tiers": [],
+      "mid_2027_note": null,
+      "local_higher_note": null,
+      "agency": "Montana Department of Labor and Industry",
+      "source_url": "https://erd.dli.mt.gov/labor-standards/wage-and-hour-payment-act/minimum-wage-history",
+      "wages": {
+        "cna": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "hha": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "lpn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "rn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        }
+      },
+      "interactive_checker_url": "https://nursingjobs.now/nursing-minimum-wage-2027/montana?utm_source=github&utm_medium=open-dataset&utm_campaign=minimum-wage-2027"
+    },
+    {
+      "code": "NE",
+      "name": "Nebraska",
+      "slug": "nebraska",
+      "rate_2026_usd": 15,
+      "rate_jan_2027_usd": 15.26,
+      "change_jan_1_usd": 0.26,
+      "rises_jan_1": true,
+      "effective_date": "2027-01-01",
+      "driver": "jan-1-cpi",
+      "healthcare_top_floor_usd": 15.26,
+      "healthcare_law": null,
+      "healthcare_tiers": [],
+      "mid_2027_note": null,
+      "local_higher_note": null,
+      "agency": "Nebraska Department of Labor",
+      "source_url": "https://dol.nebraska.gov/LaborStandards/Compliance/MinimumWage",
+      "wages": {
+        "cna": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "hha": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "lpn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "rn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        }
+      },
+      "interactive_checker_url": "https://nursingjobs.now/nursing-minimum-wage-2027/nebraska?utm_source=github&utm_medium=open-dataset&utm_campaign=minimum-wage-2027"
+    },
+    {
+      "code": "NV",
+      "name": "Nevada",
+      "slug": "nevada",
+      "rate_2026_usd": 12,
+      "rate_jan_2027_usd": 12,
+      "change_jan_1_usd": 0,
+      "rises_jan_1": false,
+      "effective_date": "2024-07-01",
+      "driver": "state-flat",
+      "healthcare_top_floor_usd": 12,
+      "healthcare_law": null,
+      "healthcare_tiers": [],
+      "mid_2027_note": null,
+      "local_higher_note": null,
+      "agency": "Nevada Office of the Labor Commissioner",
+      "source_url": "https://labor.nv.gov/",
+      "wages": {
+        "cna": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "hha": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "lpn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "rn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        }
+      },
+      "interactive_checker_url": "https://nursingjobs.now/nursing-minimum-wage-2027/nevada?utm_source=github&utm_medium=open-dataset&utm_campaign=minimum-wage-2027"
+    },
+    {
+      "code": "NH",
+      "name": "New Hampshire",
+      "slug": "new-hampshire",
+      "rate_2026_usd": 7.25,
+      "rate_jan_2027_usd": 7.25,
+      "change_jan_1_usd": 0,
+      "rises_jan_1": false,
+      "effective_date": "2009-07-24",
+      "driver": "federal",
+      "healthcare_top_floor_usd": 7.25,
+      "healthcare_law": null,
+      "healthcare_tiers": [],
+      "mid_2027_note": null,
+      "local_higher_note": null,
+      "agency": "New Hampshire Department of Labor",
+      "source_url": "https://www.nh.gov/labor/faq/wage-hour.htm",
+      "wages": {
+        "cna": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "hha": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "lpn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "rn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        }
+      },
+      "interactive_checker_url": "https://nursingjobs.now/nursing-minimum-wage-2027/new-hampshire?utm_source=github&utm_medium=open-dataset&utm_campaign=minimum-wage-2027"
+    },
+    {
+      "code": "NJ",
+      "name": "New Jersey",
+      "slug": "new-jersey",
+      "rate_2026_usd": 15.92,
+      "rate_jan_2027_usd": 16.48,
+      "change_jan_1_usd": 0.56,
+      "rises_jan_1": true,
+      "effective_date": "2027-01-01",
+      "driver": "jan-1-cpi",
+      "healthcare_top_floor_usd": 16.48,
+      "healthcare_law": null,
+      "healthcare_tiers": [],
+      "mid_2027_note": null,
+      "local_higher_note": "Applies to most employers; seasonal and small employers (<6 workers) follow a slightly lower transitional tier.",
+      "agency": "New Jersey Department of Labor and Workforce Development",
+      "source_url": "https://www.nj.gov/labor/wageandhour/support/faqs/wageandhourworkerfaqs.shtml",
+      "wages": {
+        "cna": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "hha": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "lpn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "rn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        }
+      },
+      "interactive_checker_url": "https://nursingjobs.now/nursing-minimum-wage-2027/new-jersey?utm_source=github&utm_medium=open-dataset&utm_campaign=minimum-wage-2027"
+    },
+    {
+      "code": "NM",
+      "name": "New Mexico",
+      "slug": "new-mexico",
+      "rate_2026_usd": 12,
+      "rate_jan_2027_usd": 12,
+      "change_jan_1_usd": 0,
+      "rises_jan_1": false,
+      "effective_date": "2023-01-01",
+      "driver": "state-flat",
+      "healthcare_top_floor_usd": 12,
+      "healthcare_law": null,
+      "healthcare_tiers": [],
+      "mid_2027_note": null,
+      "local_higher_note": "Santa Fe, Santa Fe County, and Las Cruces enforce higher local minimum wages.",
+      "agency": "New Mexico Department of Workforce Solutions",
+      "source_url": "https://www.dws.state.nm.us/Labor-Relations/Labor-Information/Minimum-Wage-Information",
+      "wages": {
+        "cna": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "hha": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "lpn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "rn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        }
+      },
+      "interactive_checker_url": "https://nursingjobs.now/nursing-minimum-wage-2027/new-mexico?utm_source=github&utm_medium=open-dataset&utm_campaign=minimum-wage-2027"
+    },
+    {
+      "code": "NY",
+      "name": "New York",
+      "slug": "new-york",
+      "rate_2026_usd": 16,
+      "rate_jan_2027_usd": 16,
+      "change_jan_1_usd": 0,
+      "rises_jan_1": true,
+      "effective_date": "2027-01-01",
+      "driver": "jan-1-statute",
+      "healthcare_top_floor_usd": 20,
+      "healthcare_law": "New York Public Health Law Section 3614-f sets a higher Home Care Aide minimum wage ($20.00/hr in NYC, Long Island, and Westchester; $19.00/hr in the rest of NY) effective January 1, 2027.",
+      "healthcare_tiers": [
+        {
+          "id": "ny-hca-downstate",
+          "label": "Home care aides (NYC, Long Island & Westchester)",
+          "hourlyUsd": 20,
+          "effective": "2027-01-01",
+          "nextMilestone": "Up from $19.65/hr in 2026; Medicaid cases also require Wage Parity supplemental benefits"
+        },
+        {
+          "id": "ny-hca-upstate",
+          "label": "Home care aides (Remainder of New York State)",
+          "hourlyUsd": 19,
+          "effective": "2027-01-01",
+          "nextMilestone": "Up from $18.65/hr in 2026"
+        },
+        {
+          "id": "ny-general-downstate",
+          "label": "General healthcare / hospital minimum (NYC, Long Island & Westchester)",
+          "hourlyUsd": 17,
+          "effective": "2026-01-01",
+          "nextMilestone": "General indexed updates subject to state statutory triggers"
+        }
+      ],
+      "mid_2027_note": "General minimum wage holds at $17.00 downstate / $16.00 upstate, while Home Care Aides rise +$0.35/hr on January 1, 2027.",
+      "local_higher_note": "NYC, Long Island, and Westchester have a $17.00 general floor and $20.00/hr home care aide floor plus Medicaid Wage Parity benefits.",
+      "agency": "New York State Department of Labor (NYSDOL)",
+      "source_url": "https://dol.ny.gov/minimum-wage-0",
+      "wages": {
+        "cna": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "hha": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "lpn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "rn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        }
+      },
+      "interactive_checker_url": "https://nursingjobs.now/nursing-minimum-wage-2027/new-york?utm_source=github&utm_medium=open-dataset&utm_campaign=minimum-wage-2027"
+    },
+    {
+      "code": "NC",
+      "name": "North Carolina",
+      "slug": "north-carolina",
+      "rate_2026_usd": 7.25,
+      "rate_jan_2027_usd": 7.25,
+      "change_jan_1_usd": 0,
+      "rises_jan_1": false,
+      "effective_date": "2009-07-24",
+      "driver": "federal",
+      "healthcare_top_floor_usd": 7.25,
+      "healthcare_law": null,
+      "healthcare_tiers": [],
+      "mid_2027_note": null,
+      "local_higher_note": null,
+      "agency": "North Carolina Department of Labor",
+      "source_url": "https://www.labor.nc.gov/workplace-rights/employee-rights-regarding-time-worked-and-wages-earned/minimum-wage-nc",
+      "wages": {
+        "cna": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "hha": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "lpn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "rn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        }
+      },
+      "interactive_checker_url": "https://nursingjobs.now/nursing-minimum-wage-2027/north-carolina?utm_source=github&utm_medium=open-dataset&utm_campaign=minimum-wage-2027"
+    },
+    {
+      "code": "ND",
+      "name": "North Dakota",
+      "slug": "north-dakota",
+      "rate_2026_usd": 7.25,
+      "rate_jan_2027_usd": 7.25,
+      "change_jan_1_usd": 0,
+      "rises_jan_1": false,
+      "effective_date": "2009-07-24",
+      "driver": "federal",
+      "healthcare_top_floor_usd": 7.25,
+      "healthcare_law": null,
+      "healthcare_tiers": [],
+      "mid_2027_note": null,
+      "local_higher_note": null,
+      "agency": "North Dakota Department of Labor and Human Rights",
+      "source_url": "https://www.nd.gov/labor/wage-and-hour-topics/minimum-wage",
+      "wages": {
+        "cna": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "hha": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "lpn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "rn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        }
+      },
+      "interactive_checker_url": "https://nursingjobs.now/nursing-minimum-wage-2027/north-dakota?utm_source=github&utm_medium=open-dataset&utm_campaign=minimum-wage-2027"
+    },
+    {
+      "code": "OH",
+      "name": "Ohio",
+      "slug": "ohio",
+      "rate_2026_usd": 11,
+      "rate_jan_2027_usd": 11.4,
+      "change_jan_1_usd": 0.4,
+      "rises_jan_1": true,
+      "effective_date": "2027-01-01",
+      "driver": "jan-1-cpi",
+      "healthcare_top_floor_usd": 11.4,
+      "healthcare_law": null,
+      "healthcare_tiers": [],
+      "mid_2027_note": null,
+      "local_higher_note": "Applies to employers above Ohio's annual gross receipts threshold (which covers hospitals, health systems, and care agencies).",
+      "agency": "Ohio Department of Commerce",
+      "source_url": "https://com.ohio.gov/divisions-and-programs/industrial-compliance/wage-and-hour/minimum-wage",
+      "wages": {
+        "cna": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "hha": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "lpn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "rn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        }
+      },
+      "interactive_checker_url": "https://nursingjobs.now/nursing-minimum-wage-2027/ohio?utm_source=github&utm_medium=open-dataset&utm_campaign=minimum-wage-2027"
+    },
+    {
+      "code": "OK",
+      "name": "Oklahoma",
+      "slug": "oklahoma",
+      "rate_2026_usd": 7.25,
+      "rate_jan_2027_usd": 7.25,
+      "change_jan_1_usd": 0,
+      "rises_jan_1": false,
+      "effective_date": "2009-07-24",
+      "driver": "federal",
+      "healthcare_top_floor_usd": 7.25,
+      "healthcare_law": null,
+      "healthcare_tiers": [],
+      "mid_2027_note": null,
+      "local_higher_note": null,
+      "agency": "Oklahoma Department of Labor",
+      "source_url": "https://oklahoma.gov/labor/workplace-rights/wage-hour.html",
+      "wages": {
+        "cna": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "hha": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "lpn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "rn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        }
+      },
+      "interactive_checker_url": "https://nursingjobs.now/nursing-minimum-wage-2027/oklahoma?utm_source=github&utm_medium=open-dataset&utm_campaign=minimum-wage-2027"
+    },
+    {
+      "code": "OR",
+      "name": "Oregon",
+      "slug": "oregon",
+      "rate_2026_usd": 15.55,
+      "rate_jan_2027_usd": 15.55,
+      "change_jan_1_usd": 0,
+      "rises_jan_1": false,
+      "effective_date": "2026-07-01",
+      "driver": "mid-2027",
+      "healthcare_top_floor_usd": 16.8,
+      "healthcare_law": null,
+      "healthcare_tiers": [
+        {
+          "id": "or-portland",
+          "label": "Portland Metro (urban growth boundary)",
+          "hourlyUsd": 16.8,
+          "effective": "2026-07-01",
+          "nextMilestone": "CPI update effective July 1, 2027"
+        },
+        {
+          "id": "or-standard",
+          "label": "Oregon Standard counties",
+          "hourlyUsd": 15.55,
+          "effective": "2026-07-01",
+          "nextMilestone": "CPI update effective July 1, 2027"
+        },
+        {
+          "id": "or-nonurban",
+          "label": "Oregon Nonurban counties",
+          "hourlyUsd": 14.55,
+          "effective": "2026-07-01",
+          "nextMilestone": "CPI update effective July 1, 2027"
+        }
+      ],
+      "mid_2027_note": "BOLI regional tiers update July 1, 2027 (announced by April 30). Current tiers: Portland Metro $16.80, Standard $15.55, Nonurban $14.55.",
+      "local_higher_note": "Portland Metro urban growth boundary rate is $16.80/hr (+$1.25 above Standard); nonurban counties are $14.55/hr.",
+      "agency": "Oregon Bureau of Labor and Industries (BOLI)",
+      "source_url": "https://www.oregon.gov/boli/workers/pages/minimum-wage.aspx",
+      "wages": {
+        "cna": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "hha": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "lpn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "rn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        }
+      },
+      "interactive_checker_url": "https://nursingjobs.now/nursing-minimum-wage-2027/oregon?utm_source=github&utm_medium=open-dataset&utm_campaign=minimum-wage-2027"
+    },
+    {
+      "code": "PA",
+      "name": "Pennsylvania",
+      "slug": "pennsylvania",
+      "rate_2026_usd": 7.25,
+      "rate_jan_2027_usd": 7.25,
+      "change_jan_1_usd": 0,
+      "rises_jan_1": false,
+      "effective_date": "2009-07-24",
+      "driver": "federal",
+      "healthcare_top_floor_usd": 7.25,
+      "healthcare_law": null,
+      "healthcare_tiers": [],
+      "mid_2027_note": null,
+      "local_higher_note": null,
+      "agency": "Pennsylvania Department of Labor & Industry",
+      "source_url": "https://www.pa.gov/agencies/dli/resources/compliance-laws-and-regulations/labor-management-relations/labor-law/minimum-wage-information.html",
+      "wages": {
+        "cna": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "hha": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "lpn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "rn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        }
+      },
+      "interactive_checker_url": "https://nursingjobs.now/nursing-minimum-wage-2027/pennsylvania?utm_source=github&utm_medium=open-dataset&utm_campaign=minimum-wage-2027"
+    },
+    {
+      "code": "RI",
+      "name": "Rhode Island",
+      "slug": "rhode-island",
+      "rate_2026_usd": 16,
+      "rate_jan_2027_usd": 17,
+      "change_jan_1_usd": 1,
+      "rises_jan_1": true,
+      "effective_date": "2027-01-01",
+      "driver": "jan-1-statute",
+      "healthcare_top_floor_usd": 17,
+      "healthcare_law": null,
+      "healthcare_tiers": [],
+      "mid_2027_note": null,
+      "local_higher_note": null,
+      "agency": "Rhode Island Department of Labor and Training",
+      "source_url": "https://dlt.ri.gov/regulation-and-safety/labor-standards",
+      "wages": {
+        "cna": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "hha": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "lpn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "rn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        }
+      },
+      "interactive_checker_url": "https://nursingjobs.now/nursing-minimum-wage-2027/rhode-island?utm_source=github&utm_medium=open-dataset&utm_campaign=minimum-wage-2027"
+    },
+    {
+      "code": "SC",
+      "name": "South Carolina",
+      "slug": "south-carolina",
+      "rate_2026_usd": 7.25,
+      "rate_jan_2027_usd": 7.25,
+      "change_jan_1_usd": 0,
+      "rises_jan_1": false,
+      "effective_date": "2009-07-24",
+      "driver": "federal",
+      "healthcare_top_floor_usd": 7.25,
+      "healthcare_law": null,
+      "healthcare_tiers": [],
+      "mid_2027_note": null,
+      "local_higher_note": null,
+      "agency": "U.S. Department of Labor (FLSA)",
+      "source_url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+      "wages": {
+        "cna": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "hha": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "lpn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "rn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        }
+      },
+      "interactive_checker_url": "https://nursingjobs.now/nursing-minimum-wage-2027/south-carolina?utm_source=github&utm_medium=open-dataset&utm_campaign=minimum-wage-2027"
+    },
+    {
+      "code": "SD",
+      "name": "South Dakota",
+      "slug": "south-dakota",
+      "rate_2026_usd": 11.85,
+      "rate_jan_2027_usd": 12.3,
+      "change_jan_1_usd": 0.45,
+      "rises_jan_1": true,
+      "effective_date": "2027-01-01",
+      "driver": "jan-1-cpi",
+      "healthcare_top_floor_usd": 12.3,
+      "healthcare_law": null,
+      "healthcare_tiers": [],
+      "mid_2027_note": null,
+      "local_higher_note": null,
+      "agency": "South Dakota Department of Labor and Regulation",
+      "source_url": "https://dlr.sd.gov/employment_laws/minimum_wage.aspx",
+      "wages": {
+        "cna": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "hha": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "lpn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "rn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        }
+      },
+      "interactive_checker_url": "https://nursingjobs.now/nursing-minimum-wage-2027/south-dakota?utm_source=github&utm_medium=open-dataset&utm_campaign=minimum-wage-2027"
+    },
+    {
+      "code": "TN",
+      "name": "Tennessee",
+      "slug": "tennessee",
+      "rate_2026_usd": 7.25,
+      "rate_jan_2027_usd": 7.25,
+      "change_jan_1_usd": 0,
+      "rises_jan_1": false,
+      "effective_date": "2009-07-24",
+      "driver": "federal",
+      "healthcare_top_floor_usd": 7.25,
+      "healthcare_law": null,
+      "healthcare_tiers": [],
+      "mid_2027_note": null,
+      "local_higher_note": null,
+      "agency": "U.S. Department of Labor (FLSA)",
+      "source_url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+      "wages": {
+        "cna": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "hha": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "lpn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "rn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        }
+      },
+      "interactive_checker_url": "https://nursingjobs.now/nursing-minimum-wage-2027/tennessee?utm_source=github&utm_medium=open-dataset&utm_campaign=minimum-wage-2027"
+    },
+    {
+      "code": "TX",
+      "name": "Texas",
+      "slug": "texas",
+      "rate_2026_usd": 7.25,
+      "rate_jan_2027_usd": 7.25,
+      "change_jan_1_usd": 0,
+      "rises_jan_1": false,
+      "effective_date": "2009-07-24",
+      "driver": "federal",
+      "healthcare_top_floor_usd": 7.25,
+      "healthcare_law": null,
+      "healthcare_tiers": [],
+      "mid_2027_note": null,
+      "local_higher_note": null,
+      "agency": "Texas Workforce Commission",
+      "source_url": "https://www.twc.texas.gov/programs/wage-and-hour/texas-payday-law",
+      "wages": {
+        "cna": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "hha": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "lpn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "rn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        }
+      },
+      "interactive_checker_url": "https://nursingjobs.now/nursing-minimum-wage-2027/texas?utm_source=github&utm_medium=open-dataset&utm_campaign=minimum-wage-2027"
+    },
+    {
+      "code": "UT",
+      "name": "Utah",
+      "slug": "utah",
+      "rate_2026_usd": 7.25,
+      "rate_jan_2027_usd": 7.25,
+      "change_jan_1_usd": 0,
+      "rises_jan_1": false,
+      "effective_date": "2009-07-24",
+      "driver": "federal",
+      "healthcare_top_floor_usd": 7.25,
+      "healthcare_law": null,
+      "healthcare_tiers": [],
+      "mid_2027_note": null,
+      "local_higher_note": null,
+      "agency": "Utah Labor Commission",
+      "source_url": "https://laborcommission.utah.gov/divisions/antidiscrimination-and-labor-uald/wage-claim/",
+      "wages": {
+        "cna": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "hha": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "lpn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "rn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        }
+      },
+      "interactive_checker_url": "https://nursingjobs.now/nursing-minimum-wage-2027/utah?utm_source=github&utm_medium=open-dataset&utm_campaign=minimum-wage-2027"
+    },
+    {
+      "code": "VT",
+      "name": "Vermont",
+      "slug": "vermont",
+      "rate_2026_usd": 14.42,
+      "rate_jan_2027_usd": 14.91,
+      "change_jan_1_usd": 0.49,
+      "rises_jan_1": true,
+      "effective_date": "2027-01-01",
+      "driver": "jan-1-cpi",
+      "healthcare_top_floor_usd": 14.91,
+      "healthcare_law": null,
+      "healthcare_tiers": [],
+      "mid_2027_note": null,
+      "local_higher_note": null,
+      "agency": "Vermont Department of Labor",
+      "source_url": "https://labor.vermont.gov/rights-and-wages",
+      "wages": {
+        "cna": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "hha": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "lpn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "rn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        }
+      },
+      "interactive_checker_url": "https://nursingjobs.now/nursing-minimum-wage-2027/vermont?utm_source=github&utm_medium=open-dataset&utm_campaign=minimum-wage-2027"
+    },
+    {
+      "code": "VA",
+      "name": "Virginia",
+      "slug": "virginia",
+      "rate_2026_usd": 12.77,
+      "rate_jan_2027_usd": 13.75,
+      "change_jan_1_usd": 0.98,
+      "rises_jan_1": true,
+      "effective_date": "2027-01-01",
+      "driver": "jan-1-statute",
+      "healthcare_top_floor_usd": 13.75,
+      "healthcare_law": null,
+      "healthcare_tiers": [],
+      "mid_2027_note": null,
+      "local_higher_note": null,
+      "agency": "Virginia Department of Labor and Industry",
+      "source_url": "https://doli.virginia.gov/labor-law-division/",
+      "wages": {
+        "cna": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "hha": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "lpn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "rn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        }
+      },
+      "interactive_checker_url": "https://nursingjobs.now/nursing-minimum-wage-2027/virginia?utm_source=github&utm_medium=open-dataset&utm_campaign=minimum-wage-2027"
+    },
+    {
+      "code": "WA",
+      "name": "Washington",
+      "slug": "washington",
+      "rate_2026_usd": 17.13,
+      "rate_jan_2027_usd": 17.73,
+      "change_jan_1_usd": 0.6,
+      "rises_jan_1": true,
+      "effective_date": "2027-01-01",
+      "driver": "jan-1-cpi",
+      "healthcare_top_floor_usd": 17.73,
+      "healthcare_law": null,
+      "healthcare_tiers": [],
+      "mid_2027_note": null,
+      "local_higher_note": "Highest statewide base rate in the US; Seattle, Tukwila, SeaTac, Burien, and Bellingham enforce higher local rates.",
+      "agency": "Washington State Department of Labor & Industries (L&I)",
+      "source_url": "https://www.lni.wa.gov/workers-rights/wages/minimum-wage/",
+      "wages": {
+        "cna": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "hha": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "lpn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "rn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        }
+      },
+      "interactive_checker_url": "https://nursingjobs.now/nursing-minimum-wage-2027/washington?utm_source=github&utm_medium=open-dataset&utm_campaign=minimum-wage-2027"
+    },
+    {
+      "code": "WV",
+      "name": "West Virginia",
+      "slug": "west-virginia",
+      "rate_2026_usd": 8.75,
+      "rate_jan_2027_usd": 8.75,
+      "change_jan_1_usd": 0,
+      "rises_jan_1": false,
+      "effective_date": "2016-01-01",
+      "driver": "state-flat",
+      "healthcare_top_floor_usd": 8.75,
+      "healthcare_law": null,
+      "healthcare_tiers": [],
+      "mid_2027_note": null,
+      "local_higher_note": null,
+      "agency": "West Virginia Division of Labor",
+      "source_url": "https://labor.wv.gov/Wage-Hour/Minimum_Wage/Pages/default.aspx",
+      "wages": {
+        "cna": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "hha": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "lpn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "rn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        }
+      },
+      "interactive_checker_url": "https://nursingjobs.now/nursing-minimum-wage-2027/west-virginia?utm_source=github&utm_medium=open-dataset&utm_campaign=minimum-wage-2027"
+    },
+    {
+      "code": "WI",
+      "name": "Wisconsin",
+      "slug": "wisconsin",
+      "rate_2026_usd": 7.25,
+      "rate_jan_2027_usd": 7.25,
+      "change_jan_1_usd": 0,
+      "rises_jan_1": false,
+      "effective_date": "2009-07-24",
+      "driver": "federal",
+      "healthcare_top_floor_usd": 7.25,
+      "healthcare_law": null,
+      "healthcare_tiers": [],
+      "mid_2027_note": null,
+      "local_higher_note": null,
+      "agency": "Wisconsin Department of Workforce Development",
+      "source_url": "https://dwd.wisconsin.gov/er/laborstandards/minimumwage.htm",
+      "wages": {
+        "cna": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "hha": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "lpn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "rn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        }
+      },
+      "interactive_checker_url": "https://nursingjobs.now/nursing-minimum-wage-2027/wisconsin?utm_source=github&utm_medium=open-dataset&utm_campaign=minimum-wage-2027"
+    },
+    {
+      "code": "WY",
+      "name": "Wyoming",
+      "slug": "wyoming",
+      "rate_2026_usd": 7.25,
+      "rate_jan_2027_usd": 7.25,
+      "change_jan_1_usd": 0,
+      "rises_jan_1": false,
+      "effective_date": "2009-07-24",
+      "driver": "federal",
+      "healthcare_top_floor_usd": 7.25,
+      "healthcare_law": null,
+      "healthcare_tiers": [],
+      "mid_2027_note": null,
+      "local_higher_note": null,
+      "agency": "U.S. Department of Labor (FLSA; WY statutory rate $5.15 superseded by federal $7.25)",
+      "source_url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+      "wages": {
+        "cna": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "hha": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "lpn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        },
+        "rn": {
+          "p10": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p90": null,
+          "annual_median": null,
+          "employment": null
+        }
+      },
+      "interactive_checker_url": "https://nursingjobs.now/nursing-minimum-wage-2027/wyoming?utm_source=github&utm_medium=open-dataset&utm_campaign=minimum-wage-2027"
+    }
+  ]
+}
